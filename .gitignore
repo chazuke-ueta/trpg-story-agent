@@ -1,0 +1,16 @@
+# APIキーなどの秘密情報を含むファイル
+.env
+
+# ユーザーが実行するたびに生成されるメモリファイル
+story_memory.json
+
+# Pythonの仮想環境フォルダ
+Lang-trpg-env/
+shunshun/
+venv/
+
+# Pythonが自動生成するキャッシュファイル
+__pycache__/
+
+# macOSが自動生成するシステムファイル
+.DS_Storegit remote add origin
