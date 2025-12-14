@@ -14,3 +14,6 @@ __pycache__/
 
 # macOSが自動生成するシステムファイル
 .DS_Storegit remote add origin
+
+# ベクトルデータベース (ChromaDBなど)
+trpg_chroma_db/
